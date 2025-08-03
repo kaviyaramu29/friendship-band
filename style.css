@@ -1,0 +1,43 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+  background: #fff7f0;
+  padding: 50px;
+}
+
+.container {
+  max-width: 600px;
+  margin: auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+input, button {
+  padding: 10px;
+  font-size: 1rem;
+  margin: 10px;
+  border-radius: 10px;
+}
+
+#output {
+  margin-top: 30px;
+}
+
+.band {
+  width: 200px;
+  height: 30px;
+  margin: 20px auto;
+  border-radius: 15px;
+}
+svg {
+  margin-top: 20px;
+}
+
+.text-message {
+  font-size: 24px;
+  margin-top: 20px;
+  color: #333;
+}
+
